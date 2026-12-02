@@ -1,0 +1,340 @@
+ :root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #f0ecf4;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(232, 233, 240, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+    
+  }
+}
+
+h2 {
+ 
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+} */
+
+
+
+body{
+  background-color: black;
+}
+
+h1{
+  font-family: 'Times New Roman', Times, serif;
+  color: rgb(243, 6, 121);
+ 
+}
+.cont{
+  height: auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap:15px;
+  
+}
+.food-box:hover{
+  box-shadow: 0px 0px 20px 5px #ebebf0;
+}
+.food-box{
+  height: 500px;
+  width: 350px;
+  /* background-color: rgb(14, 1, 88); */
+  margin-top: 20px;
+  border-radius: 20px;
+  gap:30px;
+  
+}
+img{
+  height: 50%;
+  width: 95%;
+  border-radius: 20px;
+  margin-top: 15px;;
+  
+}
+h4{
+  color: #aba9b0;
+  line-height: 7px;
+}
+h3{
+  color: #aba9b0;
+  line-height: 7px;
+}
+
+.prod-box{
+  height: 500px;
+  width: 350px;
+  /* background-color: rgb(14, 1, 88); */
+  margin-top: 20px;
+  border-radius: 20px;
+  gap:30px;
+}
+.prod-box:hover{
+ box-shadow: 0px 0px 20px 5px #ebebf0;
+}
+ /* body{
+   background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}   */
+
+.hom{
+ 
+  margin-top: 350px;
+}
+.header{
+  height: 80px;
+  width: 100%;
+  /* background-color:#100137; */
+  border-radius: 10px;
+  gap:20px;
+  
+}
+
+ul{
+  display: flex;
+  gap: 150px;
+  justify-content: center;
+  align-items: center;
+  list-style-type: none;
+  font-size: 25px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+}
+a{
+  text-decoration: none;
+  
+}
+
+.reg-cont{
+  height: 550px;
+  width: 400px;
+ background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 50%, rgba(2, 0, 36, 1) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  margin-top: 10px;
+  margin-left: 560px;
+  border-radius: 20px;
+}
+.reg-cont:hover{
+  box-shadow: 0px 0px 20px 5px #ebebf0;
+}
+form{
+  height: 90%;
+  width: 85%;
+  background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 50%, rgba(2, 0, 36, 1) 100%);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap:15px;
+}
+input{
+  height: 25px;
+  width: 80%;
+  border-radius: 5px;
+  background-color:#f3f4f6;
+  color: #090610;
+  font-size: 19px;
+  font-family: 'Times New Roman', Times, serif;
+
+}
+button{
+  height: 30px;
+  width: 50%;
+  margin-top: 10px;
+  background-color: #090610;
+  border-radius: 5px;
+  font-size: 20px;
+}
+.login-form{
+  height: 400px;
+  width: 350px;
+  background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 50%, rgba(2, 0, 36, 1) 110%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 600px;
+  margin-top: 15px;
+  border-radius: 20px;
+}
+h5{
+  margin-bottom: 0px;
+  color: #e5e4e7;
+}
+.login-form:hover{
+  box-shadow: 0px 0px 20px 5px #ebebf0;
+}
+
+.password-box {
+    position: relative;
+    width: 80%;
+    display: flex;
+    align-items: center;
+}
+
+.password-box input {
+    width: 100%;
+    padding-right: 40px;
+    box-sizing: border-box;
+}
+
+.password-box button {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 3px;
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.photo-box{
+  height: 400px;
+   width: 350px;
+   background-color: rgb(224, 224, 237);  
+   /* background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%); */
+  margin-top: 20px;
+  border-radius: 20px;
+  gap:30px;
+ 
+}
+.photo-box:hover{
+  box-shadow: 0px 0px 20px 5px #03def1;
+}
+.photo-box h2{
+  color: #020009;
+}
+.photo-box img{
+  height: 250px;
+}
+body{
+   background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 50%,  rgba(2, 0, 36, 1) 100%);
+    
+}
+/* .photo-body{
+  height: 800px;
+  width: 100%;
+  background-color: #000207;
+} */
+.user-cont{
+   height: auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap:20px;
+}
