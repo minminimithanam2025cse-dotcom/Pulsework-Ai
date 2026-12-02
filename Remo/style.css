@@ -1,0 +1,328 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background-color: #0b07f0;
+    
+
+}
+header{
+    height: 90px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    /* position:fixed;
+    z-index: 1; */
+    background: #1194f7;
+background: radial-gradient(circle, rgba(17, 148, 247, 1) 0%, rgba(36, 36, 209, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    
+}
+
+h1{
+    font-size: 40px;
+    color: rgb(241, 12, 161);
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ul{
+    display: flex;
+    gap: 80px;
+    font-size: 25px;
+    font-weight: 600;
+    list-style-type: none;
+    padding: 30px;
+
+}
+li a{
+    text-decoration: none;
+    color: rgb(241, 12, 161);
+}
+
+li a:visited {
+    color: rgb(241, 12, 161);
+}
+
+li a:hover {
+    color: rgb(251, 249, 249);
+}
+#home{
+    height:90vh;
+    width:100%;
+
+    margin-top: 5px;
+
+    margin-right: 10px;
+    background: #1194f7;
+background: radial-gradient(circle, rgba(17, 148, 247, 1) 0%, rgba(36, 36, 209, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    /* background-color: rgb(15, 15, 112); */
+}
+video{
+    height: 100%;
+    width: 100%;
+    /* background-color: rgb(61, 61, 135); */
+    object-fit: cover;
+    border-radius: 10px;
+}
+#about{
+    height: 700px;
+    width: 100%;
+    /* background-color: rgb(5, 5, 97); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+
+    margin-top: 10px;
+
+    margin-right: 10px;
+    background: #1194f7;
+background: radial-gradient(circle, rgba(17, 148, 247, 1) 0%, rgba(36, 36, 209, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}
+.poster{
+    height:600px;
+    width: 400px;
+    /* background-color: rgb(219, 118, 196); */
+    border-radius: 20px;
+}
+.info{
+    height: 600px;
+    width: 500px;
+    /* background-color: rgb(220, 217, 219); */
+    border-radius: 20px;
+}
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.poster:hover{
+    box-shadow: 0px 0px 5px 5px rgb(241, 241, 242);
+    cursor: pointer;
+}
+h2{
+    text-align: center;
+    font-size: 25px;
+    color: rgb(241, 12, 161);
+    padding: 18px;
+    font-family:Georgia,serif;
+}
+p{
+    text-align: center;
+    font-size: 15px;
+    color: rgb(248, 246, 246);
+    padding: 8px;
+    font-family: Georgia,serif;
+}
+#cast{
+    height: 750px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+    gap: 30px;
+    margin-top: 10px;
+    margin-right: 10px;
+    background: #1194f7;
+background: radial-gradient(circle, rgba(17, 148, 247, 1) 0%, rgba(36, 36, 209, 1) 35%, rgba(0, 212, 255, 1) 100%);
+      
+
+}
+.actor{
+    height: 500px;
+    width: 550px;
+    background-color: rgb(253, 251, 253);
+    border-radius: 20px;
+       
+}
+.pics{
+    height: 70%;
+    width: 100%;
+    background-color: rgb(123, 193, 223);
+    border-radius: 20px;
+    position: relative;
+}
+.bp{
+    position:absolute;
+    left:0;
+    opacity:0;;
+}
+.pics:hover .bp{
+    opacity:1;
+    transition:1s;
+}
+h3{
+    text-align: center;
+    font-size: 15px;
+    padding: 18px;
+    font-family:Georgia,serif;
+    color: rgb(241, 12, 161);
+
+}
+h4{
+    text-align: center;
+    font-size: 15px;
+    padding: 18px;
+    font-family:Georgia,serif;
+
+}
+button{
+    height: 45px;
+    width: 100%;
+    background-color: rgb(241, 12, 161);
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+    color: rgb(248, 246, 246);
+    font-family: Georgia,serif;
+    align-items: center;
+    justify-content: center;
+    
+
+   
+}
+button:hover{
+
+    box-shadow: 0px 0px 5px 5px rgb(241, 241, 242);
+    cursor: pointer;
+}
+#songs{
+    height: 700px;
+    width: 100%;
+    background: #1194f7;
+background: radial-gradient(circle, rgba(17, 148, 247, 1) 0%, rgba(36, 36, 209, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 10px;
+   
+
+}
+.song{
+    height: 45%;
+    width: 100%;
+    background-color: rgb(251, 250, 249);
+    border-radius: 10px;
+
+}
+
+#audiosong{
+    width:100%;
+    padding-bottom:50px;
+    
+    background: #1194f7;
+background: radial-gradient(circle, rgba(17, 148, 247, 1) 0%, rgba(36, 36, 209, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}
+
+.aud-parent{
+
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.aud{
+    width:30%;
+    background:#dfc8c8;
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.aud audio{
+    width:100%;
+    margin-top:20px;
+}
+
+footer{
+    width:100%;
+    background: #1194f7;
+background: radial-gradient(circle, rgba(17, 148, 247, 1) 0%, rgba(36, 36, 209, 1) 35%, rgba(0, 212, 255, 1) 100%);;
+    padding:40px 20px;
+    margin-top:20px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-around;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.footer-container h3{
+    color:#f40b93;
+    margin-bottom:20px;
+}
+
+.social-icons a{
+    font-size:35px;
+    margin-right:20px;
+    color:white;
+    transition:.5s;
+}
+
+.social-icons a:hover{
+    color:rgb(236, 4, 124);
+}
+
+.quick-links{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.quick-links a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+}
+
+
+.quick-links a:hover{
+    color:rgb(233, 9, 125);
+}
+
+.footer-about {
+    width: 35%;
+}
+
+.footer-about h2 {
+    font-size: 35px;
+    color: rgb(238, 8, 108);
+    margin-bottom: 15px;
+}
+
+.footer-about p {
+    color: #f8f5f5;
+    line-height: 1.7;
+}
+
+.footer-info{
+    margin-top:40px;
+    text-align:center;
+    border-top:1px solid rgb(243, 240, 240);
+    padding-top:25px;
+}
+
+.footer-info p{
+    margin-top:15px;
+    line-height:30px;
+}
+
+.footer-info a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.footer-info a:hover{
+    color:rgb(254, 8, 189);
+}
